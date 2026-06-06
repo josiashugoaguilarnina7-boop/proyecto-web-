@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compras Familiares</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Simulador de Compras Familiares</h1>
+    <p>Abastecimiento, precios y consumo familiar</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Inicio</h2>
+
+        <img src="img/compras.jpg" alt="Compras familiares">
+
+        <p>
+            Esta página permite calcular si el presupuesto familiar
+            alcanza para realizar una compra de productos básicos.
+        </p>
+    </section>
+
+    <section>
+        <h2>Contexto</h2>
+
+        <img src="img/supermercado.jpg" alt="Supermercado">
+
+        <p>
+            Debido al aumento de precios de algunos productos,
+            muchas familias deben controlar mejor sus gastos.
+            Este simulador ayuda a analizar el presupuesto disponible.
+        </p>
+    </section>
+
+    <section>
+        <h2>Simulador</h2>
+
+        <label>Presupuesto disponible (Bs):</label>
+        <br>
+        <input type="number" id="presupuesto">
+
+        <br><br>
+
+        <label>Precio del producto (Bs):</label>
+        <br>
+        <input type="number" id="precio">
+
+        <br><br>
+
+        <label>Cantidad:</label>
+        <br>
+        <input type="number" id="cantidad">
+
+        <br><br>
+
+        <button id="calcular">
+            Calcular
+        </button>
+
+        <button id="limpiar">
+            Limpiar
+        </button>
+    </section>
+
+    <section>
+        <h2>Resultados</h2>
+
+        <div id="resultado">
+            Aquí aparecerán los resultados.
+        </div>
+    </section>
+
+    <section>
+        <h2>Galería</h2>
+
+        <img src="img/presupuesto.jpg" alt="Presupuesto">
+
+        <img src="img/canasta.jpg" alt="Canasta familiar">
+    </section>
+
+    <section>
+        <h2>Casos de estudio</h2>
+
+        <table border="1">
+
+            <tr>
+                <th>Dato</th>
+                <th>Valor</th>
+            </tr>
+
+            <tr>
+                <td>Presupuesto</td>
+                <td>500 Bs</td>
+            </tr>
+
+            <tr>
+                <td>Total compra</td>
+                <td>580 Bs</td>
+            </tr>
+
+        </table>
+
+        <p>
+            Resultado esperado:
+            El presupuesto no alcanza y faltan 80 Bs.
+        </p>
+    </section>
+
+    <section>
+        <h2>Conclusiones</h2>
+
+        <p>
+            El simulador permite analizar rápidamente si una
+            compra puede realizarse con el presupuesto disponible.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        Autor: JOSIAS HUGO AGUILAR NINA
+
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
